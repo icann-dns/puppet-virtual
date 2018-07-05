@@ -1,0 +1,3 @@
+# i dont think this is working, we override them in the spec test
+is_virtual: true
+virtual: vmware

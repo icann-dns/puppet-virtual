@@ -1,0 +1,6 @@
+virtual::vmware::packages:
+  - open-vm-tools
+virtual::vmware::services:
+  - vmware-guestd
+  - vmware-kmod
+virtual::vmware::tool_box_cmd: /usr/local/bin/vmware-toolbox-cmd
