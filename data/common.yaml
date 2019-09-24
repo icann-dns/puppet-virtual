@@ -1,6 +1,5 @@
 virtual::vmware::packages:
   - open-vm-tools
-  - open-vm-tools-dkms
 virtual::vmware::services:
   - open-vm-tools
 virtual::vmware::tool_box_cmd: /usr/bin/vmware-toolbox-cmd
