@@ -1,0 +1,3 @@
+virtual::vmware::packages:
+  - open-vm-tools
+  - open-vm-tools-dkms
